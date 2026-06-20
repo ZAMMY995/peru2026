@@ -1,11 +1,13 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Perú Itinerario Interactivo (17 - 26 Junio)</title>
-  <!-- Tailwind CSS CDN -->
+  <title>Perú Itinerario Interactivo 2026</title>
+  <!-- Tailwind CSS para un diseño moderno y altamente adaptativo en móviles -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans (Moderna) y Playfair Display (Serif Elegante) -->
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
     body {
@@ -14,10 +16,10 @@
     .serif-title {
       font-family: 'Playfair Display', serif;
     }
-    /* Custom scrollbar */
+    /* Estilización del scroll lateral en móviles */
     ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
+      width: 5px;
+      height: 5px;
     }
     ::-webkit-scrollbar-track {
       background: #f1f1f1;
@@ -26,60 +28,57 @@
       background: #cbd5e1;
       border-radius: 3px;
     }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #94a3b8;
-    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col pb-16 md:pb-0">
 
-  <!-- Header / Hero Section -->
-  <header class="bg-gradient-to-r from-red-700 via-amber-600 to-red-800 text-white shadow-md relative overflow-hidden">
+  <!-- Cabecera Principal -->
+  <header class="bg-gradient-to-r from-red-800 via-amber-600 to-red-950 text-white shadow-md relative overflow-hidden">
     <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
     <div class="max-w-6xl mx-auto px-4 py-6 md:py-8 relative z-10">
       <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
-          <span class="bg-amber-400 text-slate-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Plan de Viaje Premium</span>
-          <h1 class="text-3xl md:text-4xl font-extrabold mt-2 tracking-tight serif-title">Explora Perú: Costa & Desierto</h1>
+          <span class="bg-amber-400 text-slate-950 text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Itinerario Optimizado v2.0</span>
+          <h1 class="text-3xl md:text-4xl font-extrabold mt-2 tracking-tight serif-title">Perú: Costa, Desierto & Compras</h1>
           <p class="text-amber-100 text-sm md:text-base mt-1 flex items-center gap-2">
-            <span>📅 17 al 26 de Junio</span>
+            <span>📅 Del 17 al 26 de Junio, 2026</span>
             <span>•</span>
             <span>📍 Lima - Paracas - Huacachina</span>
           </p>
         </div>
-        <div class="bg-white/10 backdrop-blur-md rounded-xl p-3 flex gap-4 text-center border border-white/20">
+        <div class="bg-white/10 backdrop-blur-md rounded-xl p-3 flex gap-4 text-center border border-white/10">
           <div>
-            <span class="block text-xs text-amber-200">Duración</span>
+            <span class="block text-[10px] text-amber-200 uppercase font-semibold">Año</span>
+            <span class="text-lg font-bold">2026</span>
+          </div>
+          <div class="w-[1px] bg-white/20 self-stretch"></div>
+          <div>
+            <span class="block text-[10px] text-amber-200 uppercase font-semibold">Duración</span>
             <span class="text-lg font-bold">10 Días</span>
           </div>
           <div class="w-[1px] bg-white/20 self-stretch"></div>
           <div>
-            <span class="block text-xs text-amber-200">Destinos</span>
-            <span class="text-lg font-bold">3 Regiones</span>
-          </div>
-          <div class="w-[1px] bg-white/20 self-stretch"></div>
-          <div>
-            <span class="block text-xs text-amber-200">Temporada</span>
-            <span class="text-lg font-bold">Invierno (Seco)</span>
+            <span class="block text-[10px] text-amber-200 uppercase font-semibold">Clima</span>
+            <span class="text-lg font-bold">Seco / Fresco</span>
           </div>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- Navigation Bar (Sticky) -->
+  <!-- Navegación Fija Superior -->
   <nav class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
     <div class="max-w-6xl mx-auto px-4">
       <div class="flex justify-around md:justify-start md:gap-8 overflow-x-auto py-3">
-        <button onclick="switchTab('itinerario')" id="tab-itinerario" class="nav-tab active flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 bg-red-50 text-red-700">
+        <button onclick="switchTab('itinerario')" id="tab-itinerario" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition bg-red-50 text-red-700">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-          Itinerario
+          Itinerario Diario
         </button>
-        <button onclick="switchTab('presupuesto')" id="tab-presupuesto" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 text-slate-600 hover:bg-slate-100">
+        <button onclick="switchTab('presupuesto')" id="tab-presupuesto" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:bg-slate-100">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
           Presupuesto
         </button>
-        <button onclick="switchTab('equipaje')" id="tab-equipaje" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-200 text-slate-600 hover:bg-slate-100">
+        <button onclick="switchTab('equipaje')" id="tab-equipaje" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:bg-slate-100">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-5 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
           Equipaje & Tips
         </button>
@@ -87,19 +86,19 @@
     </div>
   </nav>
 
-  <!-- Main Content Area -->
+  <!-- Contenedor Principal de Vistas -->
   <main class="max-w-6xl mx-auto px-4 py-6 flex-grow w-full">
 
     <!-- TAB 1: ITINERARIO -->
     <div id="content-itinerario" class="tab-content space-y-6">
       
-      <!-- Currency Display Alert -->
+      <!-- Conversor de Moneda Fijo e Inteligente -->
       <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-sm">
         <div class="flex items-start gap-3">
           <span class="text-2xl mt-0.5">💡</span>
           <div>
-            <h4 class="font-bold text-amber-900 text-sm">Precios Referenciales Actualizados</h4>
-            <p class="text-xs text-amber-800 mt-0.5">Calculados para temporada alta en Perú. ¡Alterna la moneda para ver los costos aproximados en Soles (PEN) o Dólares (USD)!</p>
+            <h4 class="font-bold text-amber-900 text-sm">Calendario de Junio 2026 Actualizado</h4>
+            <p class="text-xs text-amber-800 mt-0.5">Días alineados al almanaque de 2026. Los precios se actualizan automáticamente en la moneda de tu elección.</p>
           </div>
         </div>
         <div class="flex bg-amber-100 p-1 rounded-lg border border-amber-300 self-start sm:self-center">
@@ -108,64 +107,52 @@
         </div>
       </div>
 
-      <!-- Quick Timeline Links -->
+      <!-- Acceso Rápido por Días Calendario -->
       <div class="flex gap-2 overflow-x-auto pb-2 -mx-4 px-4 scroll-smooth">
-        <button onclick="scrollToDay(17)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">17 Jun</button>
-        <button onclick="scrollToDay(18)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">18 Jun</button>
-        <button onclick="scrollToDay(19)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">19 Jun</button>
-        <button onclick="scrollToDay(20)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">20 Jun</button>
-        <button onclick="scrollToDay(21)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">21 Jun</button>
-        <button onclick="scrollToDay(22)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">22 Jun</button>
-        <button onclick="scrollToDay(23)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">23 Jun</button>
-        <button onclick="scrollToDay(24)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">24 Jun</button>
-        <button onclick="scrollToDay(25)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">25 Jun</button>
-        <button onclick="scrollToDay(26)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3.5 py-2 rounded-full transition">26 Jun</button>
+        <button onclick="scrollToDay(17)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Mié 17</button>
+        <button onclick="scrollToDay(18)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Jue 18</button>
+        <button onclick="scrollToDay(19)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Vie 19</button>
+        <button onclick="scrollToDay(20)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Sáb 20</button>
+        <button onclick="scrollToDay(21)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Dom 21</button>
+        <button onclick="scrollToDay(22)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Lun 22</button>
+        <button onclick="scrollToDay(23)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Mar 23</button>
+        <button onclick="scrollToDay(24)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Mié 24</button>
+        <button onclick="scrollToDay(25)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Jue 25</button>
+        <button onclick="scrollToDay(26)" class="flex-shrink-0 bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-semibold px-3 py-2 rounded-full transition">Vie 26</button>
       </div>
 
-      <!-- Itinerary Timeline -->
+      <!-- Línea de Tiempo del Viaje -->
       <div class="space-y-8 relative before:absolute before:inset-0 before:left-4 before:md:left-6 before:w-1 before:bg-slate-200">
         
         <!-- DIA 17 JUNIO -->
-        <div id="day-17" class="relative pl-10 md:pl-14 day-section">
+        <div id="day-17" class="relative pl-10 md:pl-14 day-section animate-fade-in">
           <div class="absolute left-1 md:left-3 top-1 bg-red-600 border-4 border-white rounded-full w-7 h-7 flex items-center justify-center text-white shadow-md">
             <span class="text-[10px] font-bold">17</span>
           </div>
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Lunes 17 de Junio</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Miércoles 17 de Junio de 2026</span>
                 <h3 class="text-xl font-bold text-slate-900 mt-1">Llegada a Lima & Descanso</h3>
               </div>
-              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Miraflores
               </span>
             </div>
             <div class="p-5 space-y-4">
               <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div class="border border-slate-100 rounded-xl p-3.5 bg-slate-50">
-                  <h4 class="font-bold text-sm text-slate-900 flex items-center gap-2">
-                    🛬 23:15 Hrs - Arribo
-                  </h4>
-                  <p class="text-xs text-slate-600 mt-1">Llegada al Aeropuerto Internacional Jorge Chávez. Control de migraciones y retiro de equipaje.</p>
+                  <h4 class="font-bold text-sm text-slate-900 flex items-center gap-2">🛫 23:15 Hrs - Arribo</h4>
+                  <p class="text-xs text-slate-600 mt-1">Aterrizaje en el Aeropuerto Internacional Jorge Chávez. Trámites de equipaje nocturno.</p>
                 </div>
                 <div class="border border-slate-100 rounded-xl p-3.5 bg-slate-50">
-                  <h4 class="font-bold text-sm text-slate-900 flex items-center gap-2">
-                    🚗 Traslado Seguro a Miraflores
-                  </h4>
-                  <p class="text-xs text-slate-600 mt-1">Recorrido de 18 km (40-60 minutos de trayecto nocturno). Recomendado usar Uber o Taxi oficial del aeropuerto.</p>
+                  <h4 class="font-bold text-sm text-slate-900">🚗 Transporte Seguro</h4>
+                  <p class="text-xs text-slate-600 mt-1">Trayecto seguro hacia tu hotel en Miraflores. (Duración: 40-60 min).</p>
                   <div class="mt-3 flex flex-wrap gap-2">
                     <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md font-semibold border border-emerald-100" data-price="70">Uber: S/. 70.00 (~$18.60)</span>
-                    <a href="https://maps.app.goo.gl/uF5W6GgYgBwNPrg47" target="_blank" class="text-xs text-red-600 font-semibold hover:underline flex items-center gap-1">📍 Ver Ruta Aeropuerto ➜ Miraflores</a>
+                    <a href="https://maps.app.goo.gl/uF5W6GgYgBwNPrg47" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Ver Ruta Aeropuerto</a>
                   </div>
                 </div>
-              </div>
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Recomendación Experta (Seguridad primero)
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  <strong>No tomes taxis informales afuera del aeropuerto.</strong> A la salida de aduanas hay stands de taxis autorizados (<em>Taxi Directo, Taxi Green</em>) que cobran aprox. S/. 70-90. Si pides Uber, espéralo dentro del estacionamiento principal donde se te indique en la app, nunca salgas a la avenida Faucett de noche.
-                </p>
               </div>
             </div>
           </div>
@@ -179,62 +166,50 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Martes 18 de Junio</span>
-                <h3 class="text-xl font-bold text-slate-900 mt-1">Lima Histórica & Espectáculo de Luces</h3>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Jueves 18 de Junio de 2026</span>
+                <h3 class="text-xl font-bold text-slate-900 mt-1">Lima Histórica & Circuito del Agua</h3>
               </div>
-              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Miraflores
               </span>
             </div>
             <div class="p-5 space-y-4">
               <div class="space-y-3">
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Mañana (09:00)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Centro Histórico de Lima</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Visita la <strong>Plaza Mayor</strong>, la magnífica <strong>Catedral de Lima</strong> y asiste al cambio de guardia en el <strong>Palacio de Gobierno</strong> (11:45 AM). Luego, recorre el impresionante <strong>Monasterio de San Francisco</strong> y sus misteriosas catacumbas subterráneas.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Plaza Mayor & Catacumbas</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Visita la Plaza de Armas, la Catedral y el Convento de San Francisco con sus asombrosas catacumbas.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
                       <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="20">Catacumbas: S/. 20.00 (~$5.30)</span>
-                      <a href="https://maps.app.goo.gl/9Q6t8n4K96C2WymA8" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Plaza Mayor en Maps</a>
-                      <span>•</span>
-                      <a href="https://maps.app.goo.gl/4XfF76CGrzXv9NfV6" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Catacumbas en Maps</a>
+                      <a href="https://maps.app.goo.gl/9Q6t8n4K96C2WymA8" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Plaza de Armas</a>
                     </div>
                   </div>
                 </div>
 
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌇 Tarde (13:30)</span>
                   <div class="flex-grow">
                     <h4 class="font-bold text-sm text-slate-900">Mercado Central & Barrio Chino</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Camina por los pasillos del Mercado Central. Luego, cruza al Barrio Chino para almorzar un delicioso **"Chifa"** (fusión cantonesa-peruana) en un restaurante local como el clásico Wa Lok.</p>
+                    <p class="text-xs text-slate-600 mt-0.5">Almuerza un riquísimo almuerzo Chifa en el clásico Barrio Chino limeño.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="45">Almuerzo Chifa: S/. 45.00 (~$12.00)</span>
-                      <a href="https://maps.app.goo.gl/S4p2Xj4z4M6G4a6s8" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Barrio Chino en Maps</a>
+                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="45">Chifa Promedio: S/. 45.00 (~$12.00)</span>
+                      <a href="https://maps.app.goo.gl/S4p2Xj4z4M6G4a6s8" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Calle Capón</a>
                     </div>
                   </div>
                 </div>
 
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌃 Noche (18:00)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Circuito Mágico del Agua</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Disfruta de un alucinante show de fuentes de agua iluminadas con láseres, música y proyecciones de folclore peruano en el histórico Parque de la Reserva.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Espectáculo del Agua</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Disfruta de las fuentes de luz y sonido en el Circuito Mágico del Agua.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="4">Entrada Parque: S/. 4.00 (~$1.10)</span>
-                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md border border-emerald-100" data-price="25">Uber desde Miraflores: S/. 25.00 (~$6.70)</span>
-                      <a href="https://maps.app.goo.gl/U4z2x9Zf19GvR6Y3A" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Circuito de Aguas en Maps</a>
+                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="4">Entrada: S/. 4.00 (~$1.10)</span>
+                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md" data-price="25">Uber: S/. 25.00 (~$6.70)</span>
                     </div>
                   </div>
                 </div>
-              </div>
-
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Recomendación Experta (Seguridad en el Centro)
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  El Centro Histórico y el Barrio Chino son zonas muy concurridas. <strong>Lleva tu mochila al frente, mantén tu celular guardado</strong> y no lleves joyas llamativas. En el Circuito del Agua, te sugerimos comprar las entradas online con anticipación a través de su web oficial para evitar las largas colas de taquilla.
-                </p>
               </div>
             </div>
           </div>
@@ -248,53 +223,60 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Miércoles 19 de Junio</span>
-                <h3 class="text-xl font-bold text-slate-900 mt-1">Acantilados de Miraflores & Bohemio Barranco</h3>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Viernes 19 de Junio de 2026</span>
+                <h3 class="text-xl font-bold text-slate-900 mt-1">Miraflores & Barranco Bohemio</h3>
               </div>
-              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Miraflores
               </span>
             </div>
             <div class="p-5 space-y-4">
               <div class="space-y-3">
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Mañana (09:30)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Paseo por el Malecón, Larcomar & Parque del Amor</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Recorre los imponentes acantilados de la Costa Verde. Visita el Parque del Amor para ver sus mosaicos inspirados en Gaudí y la icónica escultura "El Beso". Desciende caminando hasta el centro comercial Larcomar, construido de forma única dentro del acantilado con asombrosas vistas al Océano Pacífico.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Malecón, Parque del Amor & Larcomar</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Camina por los hermosos parques del acantilado y Larcomar frente al Océano Pacífico.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md">Entrada: Gratis</span>
-                      <a href="https://maps.app.goo.gl/5t9eN1d667N5Z7Z88" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Parque del Amor en Maps</a>
+                      <a href="https://maps.app.goo.gl/5t9eN1d667N5Z7Z88" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Parque del Amor</a>
                     </div>
                   </div>
                 </div>
 
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌇 Tarde (14:30)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Bohemia y Arte en Barranco</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Trasládate a Barranco (el distrito bohemio y artístico de Lima). Cruza el famoso <strong>Puente de los Suspiros</strong> conteniendo la respiración según la tradición. Explora la Bajada de Baños que desciende al mar, los vibrantes murales callejeros de arte urbano y tómate un café o helado artesanal en Blu.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Barranco & Puente de los Suspiros</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Visita el distrito cultural y sus emblemáticos murales coloridos de arte urbano.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md border border-emerald-100" data-price="12">Uber Miraflores ➜ Barranco: S/. 12.00 (~$3.20)</span>
-                      <a href="https://maps.app.goo.gl/hU5w2z88Z59Y6D7q9" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Puente de los Suspiros en Maps</a>
+                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md" data-price="12">Uber: S/. 12.00 (~$3.20)</span>
                     </div>
                   </div>
                 </div>
-              </div>
 
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Recomendación Experta (Gastronomía local)
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  Para almorzar en Barranco te sugerimos encarecidamente visitar <strong>Isolina Taberna Peruana</strong> (cocina criolla espectacular para compartir, llega temprano porque se llena) o <strong>Cervecería Barbarian</strong> si prefieres una burger con buenas cervezas artesanales locales.
-                </p>
+                <!-- NOVEDAD: PROPUESTAS COPAS & PIQUEOS LIMA -->
+                <div class="mt-4 p-4 bg-red-50/50 border border-red-100 rounded-xl space-y-3">
+                  <h4 class="text-xs font-bold text-red-800 uppercase tracking-wider flex items-center gap-1.5">🥂 Copas y Piqueos Económicos para hoy (Barranco / Miraflores)</h4>
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <div class="bg-white p-3 rounded-lg shadow-xs border border-slate-100">
+                      <span class="text-xs font-bold text-slate-900">🍺 Juanito de Barranco (Frente a Plaza Barranco)</span>
+                      <p class="text-[11px] text-slate-600 mt-1">Famosa taberna antigua. Excelente Chilcano de Pisco casero y su icónica Butifarra (sándwich de jamón del país con sarsa criolla).</p>
+                      <span class="text-[10px] font-bold text-emerald-700 block mt-1.5">Presupuesto: S/. 25 - 40 p/p</span>
+                    </div>
+                    <div class="bg-white p-3 rounded-lg shadow-xs border border-slate-100">
+                      <span class="text-xs font-bold text-slate-900">🍸 Bar Piselli (Barranco - 28 de Julio)</span>
+                      <p class="text-[11px] text-slate-600 mt-1">Auténtico bar bohemio, rústico y sumamente barato. Pídete un pisco, cerveza o chilcano acompañado de sus deliciosos tequeños de queso o sándwich caprese.</p>
+                      <span class="text-[10px] font-bold text-emerald-700 block mt-1.5">Presupuesto: S/. 20 - 35 p/p</span>
+                    </div>
+                  </div>
+                </div>
+
               </div>
             </div>
           </div>
         </div>
 
-        <!-- DIA 20 JUNIO -->
+        <!-- DIA 20 JUNIO (CAMBIADO A COMPRAS) -->
         <div id="day-20" class="relative pl-10 md:pl-14 day-section">
           <div class="absolute left-1 md:left-3 top-1 bg-red-600 border-4 border-white rounded-full w-7 h-7 flex items-center justify-center text-white shadow-md">
             <span class="text-[10px] font-bold">20</span>
@@ -302,50 +284,56 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Jueves 20 de Junio</span>
-                <h3 class="text-xl font-bold text-slate-900 mt-1">Santuario Arqueológico de Pachacamac</h3>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Sábado 20 de Junio de 2026</span>
+                <h3 class="text-xl font-bold text-slate-900 mt-1">Día de Compras: Mercado Artesanal vs Gamarra</h3>
               </div>
-              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Miraflores
               </span>
             </div>
             <div class="p-5 space-y-4">
-              <div class="space-y-3">
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
-                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Mañana (08:30)</span>
-                  <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Excursión a Pachacamac (Valle de Lurín)</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Visita este monumental santuario de barro dedicado al dios creador Pachacámac, el oráculo más importante de la costa pre-inca e inca. Explora el Templo del Sol, el Acllahuasi (casa de las elegidas) y su moderno museo de sitio.</p>
-                    <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="15">Entrada Adulto: S/. 15.00 (~$4.00)</span>
-                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md border border-emerald-100" data-price="120">Tour Organizado c/ Guía: S/. 120.00 (~$32.00)</span>
-                      <a href="https://maps.app.goo.gl/4K4y9u98y76G6D7q8" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Ubicación de Pachacamac en Maps</a>
-                    </div>
+              <p class="text-xs text-slate-600 leading-relaxed">Sábado es perfecto para salir de compras. Te sugerimos dos opciones totalmente distintas según lo que busques:</p>
+              
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <!-- Opción A: Mercados Artesanales -->
+                <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 hover:bg-white transition flex flex-col justify-between">
+                  <div>
+                    <span class="bg-amber-100 text-amber-800 text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase">Opción Segura & Cómoda</span>
+                    <h4 class="font-bold text-sm text-slate-900 mt-2">Mercados Artesanales (Miraflores)</h4>
+                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">Ubicados en la Av. Petit Thouars (caminando desde tu hotel). Son galerías tranquilas llenas de artesanías, suéteres de alpaca, cubrecamas, platería fina peruana y recuerdos.</p>
+                    <ul class="text-[11px] text-slate-500 mt-3 space-y-1">
+                      <li>• 💸 <strong>Precios:</strong> Bajos si regateas (S/. 20 - 150).</li>
+                      <li>• 🚶 <strong>Cómo ir:</strong> Caminando o Uber corto (S/. 8.00).</li>
+                    </ul>
                   </div>
+                  <a href="https://maps.app.goo.gl/uXfF98y76D7q8D7f8" target="_blank" class="text-xs text-red-600 font-bold hover:underline mt-4 inline-block">📍 Ver Ubicación en Petit Thouars</a>
                 </div>
 
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
-                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🌇 Tarde (14:30)</span>
-                  <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Almuerzo Costero & Tarde Libre</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Regreso a Miraflores. Disfruta de una tarde relajada caminando por la Costa Verde o realizando compras de souvenirs en los mercados incas artesanales de la Av. Petit Thouars (¡más baratos que Larcomar!).</p>
+                <!-- Opción B: Gamarra -->
+                <div class="border border-slate-200 rounded-xl p-4 bg-slate-50/50 hover:bg-white transition flex flex-col justify-between">
+                  <div>
+                    <span class="bg-red-100 text-red-800 text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase">Opción Súper Barata / Aventura</span>
+                    <h4 class="font-bold text-sm text-slate-900 mt-2">Emporio Textil Gamarra (La Victoria)</h4>
+                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">El centro de confección textil más gigante de la región. Enormes centros comerciales llenos de ropa de algodón pima de primera calidad a precios increíblemente bajos directamente del taller.</p>
+                    <ul class="text-[11px] text-slate-500 mt-3 space-y-1">
+                      <li>• 💸 <strong>Precios:</strong> Ridículamente baratos (Polos de algodón desde S/. 15.00).</li>
+                      <li>• 🚶 <strong>Cómo ir:</strong> Solo en Uber (evitar ir en taxi de calle).</li>
+                    </ul>
                   </div>
+                  <a href="https://maps.app.goo.gl/S4p2Xj4z4M6G4a6s8" target="_blank" class="text-xs text-red-600 font-bold hover:underline mt-4 inline-block">📍 Ver Entrada de Gamarra (Damaso Beraún)</a>
                 </div>
               </div>
 
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Mejora Importante de Itinerario
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  Pachacámac se encuentra a 35 km al sur de Lima y el trayecto por cuenta propia (Uber) puede salir caro y ser difícil para conseguir taxi de regreso. <strong>La opción más cómoda y recomendada es contratar un tour guiado de medio día de una agencia confiable</strong> que incluya transporte de ida y vuelta desde tu hotel y guía bilingüe dentro del sitio arqueológico.
-                </p>
+              <!-- Gamarra Security Alert -->
+              <div class="bg-red-50 border border-red-200 rounded-xl p-4 text-xs text-red-900">
+                <span class="font-bold block mb-1">🚨 Guía de Sobrevivencia para Gamarra (Sábado):</span>
+                Si deciden ir a Gamarra, vayan por la mañana (10:00 AM) que está menos congestionado. Vistan de forma muy simple, sin joyas ni cámaras visibles. Mantengan el teléfono en bolsillos delanteros y lleven dinero en efectivo preferiblemente. Manténganse dentro de las calles principales peatonales como Jirón Gamarra.
               </div>
             </div>
           </div>
         </div>
 
-        <!-- DIA 21 JUNIO -->
+        <!-- DIA 21 JUNIO (CAMBIADO A PACHACAMAC) -->
         <div id="day-21" class="relative pl-10 md:pl-14 day-section">
           <div class="absolute left-1 md:left-3 top-1 bg-red-600 border-4 border-white rounded-full w-7 h-7 flex items-center justify-center text-white shadow-md">
             <span class="text-[10px] font-bold">21</span>
@@ -353,44 +341,34 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Viernes 21 de Junio</span>
-                <h3 class="text-xl font-bold text-slate-900 mt-1">Día de la Gastronomía Peruana</h3>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Domingo 21 de Junio de 2026</span>
+                <h3 class="text-xl font-bold text-slate-900 mt-1">Excursión al Santuario de Pachacámac</h3>
               </div>
-              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Miraflores
               </span>
             </div>
             <div class="p-5 space-y-4">
-              <p class="text-xs text-slate-600 leading-relaxed">Para disfrutar de la gastronomía más famosa del continente, te proponemos tres opciones fantásticas según tu estilo:</p>
-              
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
-                <div class="border border-slate-200 rounded-xl p-3 bg-slate-50/50 hover:bg-white hover:shadow-sm transition">
-                  <span class="text-lg">🥘</span>
-                  <h4 class="font-bold text-xs text-slate-900 mt-1">Opción A: Clase de Cocina</h4>
-                  <p class="text-[11px] text-slate-600 mt-1">Aprende a preparar el Ceviche perfecto y Pisco Sour original con un chef en un taller interactivo.</p>
-                  <p class="text-[11px] font-bold text-red-600 mt-2" data-price="180">Precio: S/. 180.00 (~$48.00)</p>
+              <div class="space-y-3">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
+                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Mañana (08:30)</span>
+                  <div class="flex-grow">
+                    <h4 class="font-bold text-sm text-slate-900">Pachacámac Arqueológico</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Explora el Templo del Sol, el Templo de la Luna (Acllahuasi) y el museo de sitio. El domingo es ideal porque hay menos tráfico industrial en la Panamericana Sur.</p>
+                    <div class="mt-2 flex flex-wrap gap-2 items-center">
+                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="15">Entrada: S/. 15.00 (~$4.00)</span>
+                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md font-semibold border border-emerald-100" data-price="120">Tour c/ Movilidad: S/. 120.00 (~$32.00)</span>
+                    </div>
+                  </div>
                 </div>
-                <div class="border border-slate-200 rounded-xl p-3 bg-slate-50/50 hover:bg-white hover:shadow-sm transition">
-                  <span class="text-lg">👣</span>
-                  <h4 class="font-bold text-xs text-slate-900 mt-1">Opción B: Food Tour Urbano</h4>
-                  <p class="text-[11px] text-slate-600 mt-1">Un tour de caminata en Miraflores o Barranco degustando más de 8 sabores locales, café y postres.</p>
-                  <p class="text-[11px] font-bold text-red-600 mt-2" data-price="220">Precio: S/. 220.00 (~$59.00)</p>
-                </div>
-                <div class="border border-slate-200 rounded-xl p-3 bg-slate-50/50 hover:bg-white hover:shadow-sm transition">
-                  <span class="text-lg">🐟</span>
-                  <h4 class="font-bold text-xs text-slate-900 mt-1">Opción C: Ruta Autoguiada</h4>
-                  <p class="text-[11px] text-slate-600 mt-1">Visita un mercado tradicional (Surquillo) y almuerza en una cevichería renombrada como La Mar o Canta Rana.</p>
-                  <p class="text-[11px] font-bold text-red-600 mt-2" data-price="120">Precio: S/. 120.00 (~$32.00)</p>
-                </div>
-              </div>
 
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Recomendación Experta (Cenas de Lujo)
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  Si deseas cenar en uno de los mejores restaurantes del mundo (como <strong>Central</strong>, <strong>Maido</strong> o <strong>Astrid & Gastón</strong>), <strong>debes reservar con por lo menos 2 a 3 meses de anticipación</strong> en su plataforma online. Para una excelente experiencia sin tanta antelación, prueba <em>Panchita</em> (comida criolla abundante) o <em>Huaca Pucllana</em> (cenar con vistas a las ruinas arqueológicas iluminadas).
-                </p>
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
+                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🌇 Tarde / Noche</span>
+                  <div class="flex-grow">
+                    <h4 class="font-bold text-sm text-slate-900">Almuerzo en Lurín & Tarde Libre</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Te sugerimos parar en Lurín a comer los tradicionales chicharrones dominicales y luego regresar a Miraflores para descansar.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -404,47 +382,33 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Sábado 22 de Junio</span>
-                <h3 class="text-xl font-bold text-slate-900 mt-1">Lima ➜ Paracas: Escape a la Costa Sur</h3>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Lunes 22 de Junio de 2026</span>
+                <h3 class="text-xl font-bold text-slate-900 mt-1">Lima ➜ Paracas: Escape al Océano</h3>
               </div>
-              <span class="bg-orange-100 text-orange-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-orange-100 text-orange-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Paracas
               </span>
             </div>
             <div class="p-5 space-y-4">
               <div class="space-y-3">
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
-                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🚌 Mañana (07:00)</span>
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
+                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🚌 Mañana (07:15)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Viaje en Bus Confortable</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Dirígete a la terminal de bus en Javier Prado. Salida sugerida 08:00 AM hacia Paracas en servicio Cruzero Suite de Cruz del Sur. El trayecto dura unas 3.5 a 4 horas por la carretera Panamericana Sur bordeando el desierto y el océano.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Bus Cruz del Sur</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Viaje directo de 3.5 a 4 horas a Paracas en un cómodo asiento reclinable.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
                       <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="70">Ticket de Bus: S/. 70.00 (~$18.60)</span>
-                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md border border-emerald-100" data-price="20">Uber a Terminal: S/. 20.00 (~$5.35)</span>
-                      <a href="https://maps.app.goo.gl/X4u8e98W86D7y9fQ6" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Terminal Cruz del Sur Lima en Maps</a>
                     </div>
                   </div>
                 </div>
 
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌇 Tarde (12:30)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Check-in, Playa El Chaco & Atardecer</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Llegada a Paracas y check-in en el hospedaje. Almuerza frente al mar un ceviche súper fresco. Pasa una tarde relajada caminando por la costanera del balneario de Paracas (Playa El Chaco), disfruta de la piscina de tu hotel y presencia el hermoso atardecer marino libre de neblina.</p>
-                    <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <a href="https://maps.app.goo.gl/U6K8y878y7H6D7q8" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Playa El Chaco en Maps</a>
-                    </div>
+                    <h4 class="font-bold text-sm text-slate-900">Check-in Paracas & Playa El Chaco</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Disfruta de la piscina de tu hotel y almuerza pescado fresco frente al pacífico.</p>
                   </div>
                 </div>
-              </div>
-
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Recomendación de Transporte
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  Cruz del Sur es la empresa más segura y formal para esta ruta. **Compra tus boletos por internet con anticipación** ya que los fines de semana de junio la ruta Lima-Paracas-Ica tiene una altísima demanda y se agotan rápido los mejores asientos reclinables del primer piso.
-                </p>
               </div>
             </div>
           </div>
@@ -458,48 +422,37 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Domingo 23 de Junio</span>
-                <h3 class="text-xl font-bold text-slate-900 mt-1">Islas Ballestas & El Desierto Rojo de Paracas</h3>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Martes 23 de Junio de 2026</span>
+                <h3 class="text-xl font-bold text-slate-900 mt-1">Islas Ballestas & El Desierto Rojo</h3>
               </div>
-              <span class="bg-orange-100 text-orange-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-orange-100 text-orange-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Paracas
               </span>
             </div>
             <div class="p-5 space-y-4">
               <div class="space-y-3">
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Mañana (07:45)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Navegación a las Islas Ballestas</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Embárcate en un deslizador rápido desde el muelle. Verás el enigmático geoglifo de **El Candelabro** grabado en el desierto arenoso, y llegarás a las islas llenas de fauna: miles de leones marinos, pingüinos de Humboldt, piqueros y piqueros de patas azules.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Islas Ballestas</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Bote rápido para ver el Candelabro, lobos marinos y aves guaneras en su hábitat.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="55">Tour Deslizador: S/. 55.00 (~$14.70)</span>
-                      <span class="text-xs bg-amber-100 text-amber-800 px-2.5 py-1 rounded-md font-semibold" data-price="22">Impuesto Sernanp: S/. 22.00 (~$6.00)</span>
-                      <a href="https://maps.app.goo.gl/S4u8e888y7G6D7q8" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Puerto de Embarque Paracas en Maps</a>
+                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="55">Deslizador: S/. 55.00 (~$14.70)</span>
+                      <span class="text-xs bg-amber-100 text-amber-800 px-2.5 py-1 rounded-md" data-price="22">Impuesto Sernanp: S/. 22.00 (~$5.85)</span>
                     </div>
                   </div>
                 </div>
 
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌇 Tarde (11:30)</span>
                   <div class="flex-grow">
                     <h4 class="font-bold text-sm text-slate-900">Reserva Nacional de Paracas</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Tour terrestre para explorar el desierto costero donde las dunas doradas se unen con el mar de color turquesa. Paradas espectaculares en la icónica **Playa Roja**, la villa de pescadores **Lagunillas** (perfecto para almorzar un delicioso pescado frito) y miradores naturales.</p>
+                    <p class="text-xs text-slate-600 mt-0.5">Visita la espectacular Playa Roja y almuerza pescado fresco en la ensenada de Lagunillas.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
                       <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="45">Tour Terrestre: S/. 45.00 (~$12.00)</span>
-                      <a href="https://maps.app.goo.gl/Y4u8e888y7G6D7q8" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Reserva Paracas en Maps</a>
                     </div>
                   </div>
                 </div>
-              </div>
-
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Recomendación Clave (Clima y Confort)
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  Para el bote a las Islas Ballestas **es indispensable vestir una casaca cortavientos, gorro bien ajustado y lentes de sol.** El viento marino en las mañanas de junio es sumamente helado y salpica agua. También aplícate bloqueador solar, la radiación del desierto quema intensamente aunque esté nublado.
-                </p>
               </div>
             </div>
           </div>
@@ -513,48 +466,36 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Lunes 24 de Junio</span>
-                <h3 class="text-xl font-bold text-slate-900 mt-1">Paracas ➜ Oasis de Huacachina & Adrenalina</h3>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Miércoles 24 de Junio de 2026</span>
+                <h3 class="text-xl font-bold text-slate-900 mt-1">Paracas ➜ Oasis de Huacachina & Aventura</h3>
               </div>
-              <span class="bg-yellow-100 text-yellow-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-yellow-100 text-yellow-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Huacachina
               </span>
             </div>
             <div class="p-5 space-y-4">
               <div class="space-y-3">
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Mañana (10:00)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Traslado de Paracas a Ica</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Distancia de 75 km (aproximadamente 1h 15m). Viaja cómodamente contratando un taxi privado o reservando una plaza en un minivan turístico compartido (Shuttle).</p>
+                    <h4 class="font-bold text-sm text-slate-900">Traslado de Paracas al Desierto de Ica</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Movilidad directa para llegar a almorzar frente al maravilloso oasis natural.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md border border-emerald-100" data-price="130">Taxi Privado Directo: S/. 130.00 (~$35.00)</span>
-                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="40">Shuttle Turístico p/p: S/. 40.00 (~$10.70)</span>
+                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md" data-price="130">Taxi Privado: S/. 130.00 (~$34.60)</span>
                     </div>
                   </div>
                 </div>
 
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌇 Tarde (15:30)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Buggy de Arena & Sandboard en Dunas</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Súbete a un coche tubular para recorrer a toda velocidad las dunas gigantes de Ica como si fuera una montaña rusa. Deslízate en tablas de sandboard y disfruta de la mágica puesta de sol sobre el oasis natural.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Buggies & Sandboard</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Adrenalina pura en carros areneros gigantes y deslizamiento sobre dunas infinitas al atardecer.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
                       <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="60">Tour Buggy + Tabla: S/. 60.00 (~$16.00)</span>
-                      <span class="text-xs bg-amber-100 text-amber-800 px-2.5 py-1 rounded-md font-semibold" data-price="4">Impuesto de Duna: S/. 4.00 (~$1.10)</span>
-                      <a href="https://maps.app.goo.gl/9n7N6n5M7x9D8fM5A" target="_blank" class="text-xs text-red-600 font-semibold hover:underline">📍 Oasis Huacachina en Maps</a>
                     </div>
                   </div>
                 </div>
-              </div>
-
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Recomendación Crítica (¡No lo olvides!)
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  Para el sandboard **debes usar calzado deportivo cerrado (zapatillas), NUNCA sandalias o chanclas**, de lo contrario la arena caliente te quemará los pies y no podrás deslizarte. Lleva lentes de sol muy bien ajustados para proteger tus ojos de las nubes de arena fina al bajar las dunas y mantén tu celular bien guardado en un bolsillo con cremallera.
-                </p>
               </div>
             </div>
           </div>
@@ -568,32 +509,23 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Martes 25 de Junio</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Jueves 25 de Junio de 2026</span>
                 <h3 class="text-xl font-bold text-slate-900 mt-1">Retorno de Ica a Lima</h3>
               </div>
-              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-blue-100 text-blue-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 🏨 Noche en Miraflores
               </span>
             </div>
             <div class="p-5 space-y-4">
               <div class="space-y-3">
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
                   <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Mañana (10:30)</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Traslado al Terminal de Ica & Viaje de Regreso</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Toma un taxi local desde Huacachina hasta el terminal de Cruz del Sur en la ciudad de Ica (10 minutos). Aborda el cómodo bus de las 11:00 AM. El viaje a Lima toma aproximadamente 4.5 a 5 horas de recorrido.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Viaje de Retorno en Bus</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Toma el bus Cruz del Sur de vuelta hacia la ciudad capital (4.5 horas).</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="80">Bus Ica ➜ Lima: S/. 80.00 (~$21.50)</span>
-                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md border border-emerald-100" data-price="10">Taxi local Ica: S/. 10.00 (~$2.70)</span>
+                      <span class="text-xs bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md" data-price="80">Bus Ica ➜ Lima: S/. 80.00 (~$21.30)</span>
                     </div>
-                  </div>
-                </div>
-
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
-                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🌇 Tarde / Noche</span>
-                  <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Check-in final en Lima & Cena de Despedida</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Llegada a Lima (aprox. 16:30 hrs). Traslado de la terminal al hotel de Miraflores. Sal a dar un último paseo nocturno y celebra la última noche con un buen Pisco Sour y una gran cena criolla.</p>
                   </div>
                 </div>
               </div>
@@ -609,42 +541,25 @@
           <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-md transition">
             <div class="p-5 border-b border-slate-100 bg-gradient-to-r from-slate-50 to-white flex justify-between items-start gap-4">
               <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Miércoles 26 de Junio</span>
-                <h3 class="text-xl font-bold text-slate-900 mt-1">Adiós Perú - Despedida de Lima</h3>
+                <span class="text-xs font-bold uppercase tracking-wider text-red-600">Viernes 26 de Junio de 2026</span>
+                <h3 class="text-xl font-bold text-slate-900 mt-1">Adiós Perú: Vuelo de Retorno</h3>
               </div>
-              <span class="bg-red-100 text-red-800 text-xs px-2.5 py-1 rounded-full font-semibold flex items-center gap-1">
+              <span class="bg-red-100 text-red-800 text-xs px-2.5 py-1 rounded-full font-semibold">
                 ✈️ Vuelo de Retorno
               </span>
             </div>
             <div class="p-5 space-y-4">
               <div class="space-y-3">
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
-                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Mañana / Tarde</span>
+                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition">
+                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🌅 Todo el Día</span>
                   <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Souvenirs & Café junto al mar</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Dependiendo de la hora de salida de tu vuelo internacional, aprovecha para desayunar un riquísimo café peruano orgánico con vista al pacífico en Larcomar o Miraflores. Haz tus últimas compras de chocolates finos de cacao peruano y recuerdos.</p>
-                  </div>
-                </div>
-
-                <div class="flex flex-col md:flex-row gap-2 md:gap-4 p-3 rounded-xl hover:bg-slate-50 transition border border-transparent hover:border-slate-100">
-                  <span class="text-xs font-bold text-red-600 min-w-[90px]">🛫 Salida</span>
-                  <div class="flex-grow">
-                    <h4 class="font-bold text-sm text-slate-900">Traslado al Aeropuerto</h4>
-                    <p class="text-xs text-slate-600 mt-0.5">Toma tu taxi con suficiente margen. Es necesario presentarse en el aeropuerto con **3 horas de anticipación** para vuelos internacionales.</p>
+                    <h4 class="font-bold text-sm text-slate-900">Larcomar, Compras Finales & Aeropuerto</h4>
+                    <p class="text-xs text-slate-600 mt-0.5">Aprovecha para un almuerzo relajado y dirígete al aeropuerto con 4 horas de anticipación debido al tráfico vehicular.</p>
                     <div class="mt-2 flex flex-wrap gap-2 items-center">
-                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md border border-emerald-100" data-price="70">Uber a Aeropuerto: S/. 70.00 (~$18.60)</span>
+                      <span class="text-xs bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-md" data-price="70">Uber a Aeropuerto: S/. 70.00 (~$18.60)</span>
                     </div>
                   </div>
                 </div>
-              </div>
-
-              <div class="bg-amber-50 border border-amber-100 rounded-xl p-4">
-                <h5 class="text-xs font-bold text-amber-800 uppercase tracking-wide flex items-center gap-1.5">
-                  ⭐ Recomendación de Retorno (Tráfico de Lima)
-                </h5>
-                <p class="text-xs text-amber-900 mt-1.5 leading-relaxed">
-                  <strong>El tráfico en Lima por las tardes (de 16:00 a 20:00) es caótico y denso.</strong> Si tu vuelo sale en ese horario de alta congestión, calcula por lo menos de **1.5 a 2 horas enteras de solo trayecto en taxi** de Miraflores al aeropuerto. ¡No te confíes de los mapas que marcan menor tiempo!
-                </p>
               </div>
             </div>
           </div>
@@ -657,13 +572,12 @@
     <div id="content-presupuesto" class="tab-content hidden space-y-6">
       <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
         <h3 class="text-2xl font-bold text-slate-900 serif-title">Calculadora de Presupuesto Estimado</h3>
-        <p class="text-xs text-slate-600 mt-1">Calcula y ajusta los gastos del viaje para que tengas un control total de tu economía.</p>
+        <p class="text-xs text-slate-600 mt-1">Ajusta los valores para adaptarlo en tiempo real a tu grupo de viaje.</p>
         
-        <!-- Budget Controls -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6 p-4 bg-slate-50 rounded-xl border border-slate-100">
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-700">Categoría Hospedaje (Promedio Noche)</label>
-            <select id="calc-hotel" onchange="calculateBudget()" class="mt-1.5 block w-full rounded-lg border-slate-300 bg-white p-2 text-sm shadow-sm focus:border-red-500 focus:ring-red-500 border">
+            <select id="calc-hotel" onchange="calculateBudget()" class="mt-1.5 block w-full rounded-lg border-slate-300 bg-white p-2 text-sm shadow-sm border">
               <option value="120">Económico (S/. 120 / ~$32)</option>
               <option value="250" selected>Estándar / Boutique (S/. 250 / ~$67)</option>
               <option value="550">Lujo (S/. 550 / ~$147)</option>
@@ -671,37 +585,284 @@
           </div>
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-700">Presupuesto Comida (Diario p/p)</label>
-            <select id="calc-food" onchange="calculateBudget()" class="mt-1.5 block w-full rounded-lg border-slate-300 bg-white p-2 text-sm shadow-sm focus:border-red-500 focus:ring-red-500 border">
+            <select id="calc-food" onchange="calculateBudget()" class="mt-1.5 block w-full rounded-lg border-slate-300 bg-white p-2 text-sm shadow-sm border">
               <option value="60">Económico (S/. 60 / ~$16)</option>
               <option value="120" selected>Moderado (S/. 120 / ~$32)</option>
-              <option value="280">Gourmet / Premium (S/. 280 / ~$75)</option>
+              <option value="280">Gourmet (S/. 280 / ~$75)</option>
             </select>
           </div>
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-700">Número de Viajeros</label>
-            <input type="number" id="calc-people" min="1" value="2" onchange="calculateBudget()" oninput="calculateBudget()" class="mt-1.5 block w-full rounded-lg border-slate-300 bg-white p-2 text-sm shadow-sm focus:border-red-500 focus:ring-red-500 border">
+            <input type="number" id="calc-people" min="1" value="2" onchange="calculateBudget()" oninput="calculateBudget()" class="mt-1.5 block w-full rounded-lg border-slate-300 bg-white p-2 text-sm shadow-sm border">
           </div>
         </div>
 
-        <!-- Budget Visualizer -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-          <!-- Breakdown List -->
           <div class="space-y-4">
-            <h4 class="font-bold text-slate-900 text-sm border-b pb-2">Detalle de Gastos Totales del Grupo</h4>
+            <h4 class="font-bold text-slate-900 text-sm border-b pb-2">Gastos Totales Proyectados</h4>
             
             <div class="flex justify-between items-center text-sm">
               <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-blue-500"></span> Hospedaje (9 Noches)</span>
               <span id="res-hotel" class="font-bold text-slate-900">S/. 0.00</span>
             </div>
             <div class="flex justify-between items-center text-sm">
-              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span> Comidas e Hidratación (10 Días)</span>
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span> Alimentos (10 Días)</span>
               <span id="res-food" class="font-bold text-slate-900">S/. 0.00</span>
             </div>
             <div class="flex justify-between items-center text-sm">
-              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span> Transporte Terrestre (Buses, Taxis, Ubers)</span>
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span> Transporte Terrestre</span>
               <span id="res-transport" class="font-bold text-slate-900">S/. 0.00</span>
             </div>
             <div class="flex justify-between items-center text-sm">
-              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Tours & Actividades Declaradas</span>
+              <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Actividades & Entradas</span>
               <span id="res-tours" class="font-bold text-slate-900">S/. 0.00</span>
+            </div>
+            
+            <div class="border-t pt-4 flex justify-between items-center">
+              <span class="text-base font-bold text-slate-900">Total Proyectado del Grupo:</span>
+              <span id="res-total" class="text-2xl font-extrabold text-red-600">S/. 0.00</span>
+            </div>
+          </div>
 
+          <div class="bg-slate-50 rounded-xl p-5 border border-slate-100 flex flex-col justify-between">
+            <div>
+              <h4 class="font-bold text-sm text-slate-900 mb-2">💳 Notas Financieras</h4>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                Este presupuesto calcula de forma conservadora los costos fijos de transporte y tours que declaras a lo largo de tu viaje. Te permite planificar con antelación el dinero en efectivo que requerirás retirar.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB 3: EQUIPAJE & TIPS -->
+    <div id="content-equipaje" class="tab-content hidden space-y-6">
+      
+      <!-- Lista de Equipaje Falla-Segura -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+        <h3 class="text-2xl font-bold text-slate-900 serif-title">Packing List Inteligente</h3>
+        <p class="text-xs text-slate-600 mt-1">Garantiza empacar todo lo necesario para los microclimas de Perú.</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+          <div class="space-y-3">
+            <h4 class="text-xs font-bold text-red-600 uppercase tracking-wider">🗂️ Documentación</h4>
+            <div class="space-y-2">
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 transition cursor-pointer text-xs">
+                <input type="checkbox" class="pack-item mt-0.5 rounded border-slate-300 text-red-600" value="pasaporte">
+                <span>Pasaporte original o DNI</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 transition cursor-pointer text-xs">
+                <input type="checkbox" class="pack-item mt-0.5 rounded border-slate-300 text-red-600" value="seguro">
+                <span>Seguro de viaje activo</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h4 class="text-xs font-bold text-orange-600 uppercase tracking-wider">🧥 Ropa de Costa & Desierto</h4>
+            <div class="space-y-2">
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 transition cursor-pointer text-xs">
+                <input type="checkbox" class="pack-item mt-0.5 rounded border-slate-300 text-red-600" value="abrigo">
+                <span>Casaca cortavientos (vientos fríos de Paracas)</span>
+              </label>
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 transition cursor-pointer text-xs">
+                <input type="checkbox" class="pack-item mt-0.5 rounded border-slate-300 text-red-600" value="calzado">
+                <span>Zapatillas deportivas cerradas (para dunas)</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <h4 class="text-xs font-bold text-amber-600 uppercase tracking-wider">🕶️ Cuidado & Sol</h4>
+            <div class="space-y-2">
+              <label class="flex items-start gap-2.5 p-2 rounded-lg hover:bg-slate-50 transition cursor-pointer text-xs">
+                <input type="checkbox" class="pack-item mt-0.5 rounded border-slate-300 text-red-600" value="bloqueador">
+                <span>Bloqueador solar e hidratante de labios</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Navegación Inferior Móvil -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 shadow-lg flex justify-around py-2 z-50">
+    <button onclick="switchTab('itinerario')" id="mobile-tab-itinerario" class="flex flex-col items-center text-xs font-bold text-red-600">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+      Itinerario
+    </button>
+    <button onclick="switchTab('presupuesto')" id="mobile-tab-presupuesto" class="flex flex-col items-center text-xs font-bold text-slate-400">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+      Presupuesto
+    </button>
+    <button onclick="switchTab('equipaje')" id="mobile-tab-equipaje" class="flex flex-col items-center text-xs font-bold text-slate-400">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-5 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+      Equipaje
+    </button>
+  </div>
+
+  <script>
+    let currentCurrency = 'PEN';
+    const exchangeRate = 3.75;
+
+    // Almacenamiento seguro por si el navegador está en iframe restrictivo
+    const secureStore = {
+      getItem(key) {
+        try { return localStorage.getItem(key); } catch (e) { return this.mem[key] || null; }
+      },
+      setItem(key, val) {
+        try { localStorage.setItem(key, val); } catch (e) { this.mem[key] = val; }
+      },
+      mem: {}
+    };
+
+    const fixedCosts = {
+      transport: 312, 
+      tours: 225     
+    };
+
+    window.onload = function() {
+      loadChecklist();
+      calculateBudget();
+    };
+
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+      document.getElementById('content-' + tabId).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-tab').forEach(el => {
+        el.classList.remove('bg-red-50', 'text-red-700');
+        el.classList.add('text-slate-600', 'hover:bg-slate-100');
+      });
+      
+      const tabEl = document.getElementById('tab-' + tabId);
+      if (tabEl) {
+        tabEl.classList.add('bg-red-50', 'text-red-700');
+      }
+
+      const tabs = ['itinerario', 'presupuesto', 'equipaje'];
+      tabs.forEach(t => {
+        const mTab = document.getElementById('mobile-tab-' + t);
+        if (mTab) {
+          if (t === tabId) {
+            mTab.classList.remove('text-slate-400');
+            mTab.classList.add('text-red-600');
+          } else {
+            mTab.classList.remove('text-red-600');
+            mTab.classList.add('text-slate-400');
+          }
+        }
+      });
+    }
+
+    function scrollToDay(day) {
+      const el = document.getElementById('day-' + day);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    function toggleCurrency(curr) {
+      currentCurrency = curr;
+      const isPen = curr === 'PEN';
+      
+      document.getElementById('btn-pen').className = isPen ? 'px-3 py-1 rounded text-xs font-bold bg-amber-600 text-white shadow-sm transition' : 'px-3 py-1 rounded text-xs font-bold text-amber-800 transition';
+      document.getElementById('btn-usd').className = !isPen ? 'px-3 py-1 rounded text-xs font-bold bg-amber-600 text-white shadow-sm transition' : 'px-3 py-1 rounded text-xs font-bold text-amber-800 transition';
+
+      const priceElements = document.querySelectorAll('[data-price]');
+      priceElements.forEach(el => {
+        const basePen = parseFloat(el.getAttribute('data-price'));
+        if (isPen) {
+          if (el.textContent.includes('Uber:')) el.textContent = `Uber: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Catacumbas:')) el.textContent = `Catacumbas: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Chifa Promedio:')) el.textContent = `Chifa Promedio: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Entrada:')) el.textContent = `Entrada: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Ticket de Bus:')) el.textContent = `Ticket de Bus: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Tour c/ Movilidad:')) el.textContent = `Tour c/ Movilidad: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Deslizador:')) el.textContent = `Deslizador: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Impuesto Sernanp:')) el.textContent = `Impuesto Sernanp: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Tour Terrestre:')) el.textContent = `Tour Terrestre: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Taxi Privado:')) el.textContent = `Taxi Privado: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Shuttle Turístico:')) el.textContent = `Shuttle Turístico: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Tour Buggy + Tabla:')) el.textContent = `Tour Buggy + Tabla: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Bus Ica ➜ Lima:')) el.textContent = `Bus Ica ➜ Lima: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+          else if (el.textContent.includes('Uber a Aeropuerto:')) el.textContent = `Uber a Aeropuerto: S/. ${basePen.toFixed(2)} (~$${(basePen / exchangeRate).toFixed(2)})`;
+        } else {
+          const usd = basePen / exchangeRate;
+          if (el.textContent.includes('Uber:')) el.textContent = `Uber: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Catacumbas:')) el.textContent = `Catacumbas: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Chifa Promedio:')) el.textContent = `Chifa Promedio: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Entrada:')) el.textContent = `Entrada: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Ticket de Bus:')) el.textContent = `Ticket de Bus: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Tour c/ Movilidad:')) el.textContent = `Tour c/ Movilidad: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Deslizador:')) el.textContent = `Deslizador: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Impuesto Sernanp:')) el.textContent = `Impuesto Sernanp: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Tour Terrestre:')) el.textContent = `Tour Terrestre: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Taxi Privado:')) el.textContent = `Taxi Privado: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Shuttle Turístico:')) el.textContent = `Shuttle Turístico: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Tour Buggy + Tabla:')) el.textContent = `Tour Buggy + Tabla: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Bus Ica ➜ Lima:')) el.textContent = `Bus Ica ➜ Lima: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+          else if (el.textContent.includes('Uber a Aeropuerto:')) el.textContent = `Uber a Aeropuerto: $${usd.toFixed(2)} (~S/. ${basePen.toFixed(2)})`;
+        }
+      });
+      calculateBudget();
+    }
+
+    function calculateBudget() {
+      const pCount = parseInt(document.getElementById('calc-people').value) || 1;
+      const hotelRate = parseFloat(document.getElementById('calc-hotel').value);
+      const foodRate = parseFloat(document.getElementById('calc-food').value);
+
+      const totalHotel = hotelRate * 9 * Math.ceil(pCount / 2);
+      const totalFood = foodRate * 10 * pCount;
+      const totalTransport = (150 * pCount) + fixedCosts.transport; 
+      const totalTours = fixedCosts.tours * pCount;
+
+      const total = totalHotel + totalFood + totalTransport + totalTours;
+
+      const render = (val) => {
+        return currentCurrency === 'PEN' 
+          ? `S/. ${val.toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
+          : `$ ${(val / exchangeRate).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+      };
+
+      document.getElementById('res-hotel').textContent = render(totalHotel);
+      document.getElementById('res-food').textContent = render(totalFood);
+      document.getElementById('res-transport').textContent = render(totalTransport);
+      document.getElementById('res-tours').textContent = render(totalTours);
+      document.getElementById('res-total').textContent = render(total);
+    }
+
+    const cbs = document.querySelectorAll('.pack-item');
+    cbs.forEach(cb => {
+      cb.addEventListener('change', () => {
+        const state = {};
+        cbs.forEach(c => state[c.value] = c.checked);
+        secureStore.setItem('peru_packing_state_v3', JSON.stringify(state));
+      });
+    });
+
+    function loadChecklist() {
+      const stored = secureStore.getItem('peru_packing_state_v3');
+      if (stored) {
+        const state = JSON.parse(stored);
+        cbs.forEach(cb => {
+          if (state[cb.value] !== undefined) {
+            cb.checked = state[cb.value];
+          }
+        });
+      }
+    }
+
+    function resetPackingChecklist() {
+      cbs.forEach(cb => cb.checked = false);
+      secureStore.setItem('peru_packing_state_v3', JSON.stringify({}));
+    }
+  </script>
+</body>
+</html>
